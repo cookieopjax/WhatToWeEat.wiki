@@ -1,5 +1,3 @@
-# WhatToWeEat
-
 # 專案建置懶人包
 把專案fork之後，有分成frontend和backend的資料夾，記得先進入對應資料夾再操作
 
